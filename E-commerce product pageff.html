@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>E-commerce product page</title>
+</head>
+<body>
+
+  <header>
+    <div class="left">
+      <img src="./images/logo.svg" alt="logo">
+      <nav>
+        <a href="#">Collections</a>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+
+    <div class="right">
+      <div class="cart-box">
+        <button id="cartBtn">
+          <img src="./images/icon-cart.svg" alt="cart">
+          <span id="cartCount">0</span>
+        </button>
+
+        <div id="cartMenu" class="cart-menu hide">
+          <h3>Cart</h3>
+          <div id="cartItems">Your cart is empty.</div>
+        </div>
+      </div>
+      <img src="./images/image-avatar.png" alt="avatar" class="avatar">
+    </div>
+  </header>
+
+  <main>
+    <div class="images">
+      <img src="./images/image-product-1.jpg" id="bigImg" class="big-img" alt="shoe">
+      <div class="thumbs">
+        <img src="./images/image-product-1-thumbnail.jpg" class="thumb active" data-img="./images/image-product-1.jpg">
+        <img src="./images/image-product-2-thumbnail.jpg" class="thumb" data-img="./images/image-product-2.jpg">
+        <img src="./images/image-product-3-thumbnail.jpg" class="thumb" data-img="./images/image-product-3.jpg">
+        <img src="./images/image-product-4-thumbnail.jpg" class="thumb" data-img="./images/image-product-4.jpg">
+      </div>
+    </div>
+
+    <div class="info">
+      <p class="company">SNEAKER COMPANY</p>
+      <h1>Fall Limited Edition Sneakers</h1>
+      <p class="desc">
+        These low-profile sneakers are your perfect casual wear companion.
+        Featuring a durable rubber outer sole, they’ll withstand everything the weather can offer.
+      </p>
+
+      <div class="price-box">
+        <span class="price">$125.00</span>
+        <span class="discount">50%</span>
+      </div>
+      <p class="old-price">$250.00</p>
+
+      <div class="actions">
+        <div class="counter">
+          <button id="minus">-</button>
+          <span id="count">0</span>
+          <button id="plus">+</button>
+        </div>
+        <button id="addBtn" class="add-btn">Add to cart</button>
+      </div>
+    </div>
+  </main>
+
+  <div id="lightbox" class="lightbox hide">
+    <div class="lightbox-inner">
+      <button id="closeBtn" class="close-btn">X</button>
+      <img src="./images/image-product-1.jpg" id="lightImg" class="light-img">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
